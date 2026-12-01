@@ -16,11 +16,11 @@ if (window.top !== window.self) {
 }
 
 const CONFIG = {
-  utente: 'andreamario04040-ship-it',
+  utente: 'andrea-mariotticv',
   repo: '12100-cycling-studio',
   ramo: 'main',
   // Indirizzo del sito pubblicato: da cambiare quando arriva il dominio vero.
-  sito: 'https://andreamario04040-ship-it.github.io/12100-cycling-studio',
+  sito: 'https://andrea-mariotticv.github.io/12100-cycling-studio',
   dati: 'data/bici.json',
   cartellaFoto: 'assets/img/bici',
   // Le stesse larghezze che il sito chiede nel srcset.

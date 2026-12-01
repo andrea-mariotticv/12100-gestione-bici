@@ -1,7 +1,7 @@
 # Gestione bici — 12100 Cycling Studio
 
 Pannello per aggiungere, modificare e togliere le bici in rastrelliera sul sito
-[12100 Cycling Studio](https://github.com/andreamario04040-ship-it/12100-cycling-studio).
+[12100 Cycling Studio](https://github.com/andrea-mariotticv/12100-cycling-studio).
 
 Sta apposta **fuori dal dominio del sito**: è un sito suo, su un indirizzo suo.
 Chi arriva sul sito del negozio non lo vede e non lo può nemmeno indovinare.
